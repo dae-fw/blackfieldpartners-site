@@ -1,11 +1,11 @@
 {
   "updated": "2026-11-30",
-  "updatedTime": "11:57 AM",
+  "updatedTime": "6:53 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.72",
-      "note": "Market rate, Nov 30, 11:32 AM.",
+      "value": "₱63.70",
+      "note": "Market rate, Nov 30, 6:49 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,9 +33,19 @@
   ],
   "headlines": [
     {
-      "title": "Businesses turn gloomy for January",
+      "title": "Spain’s swing to the right puts Vox center stage on policy",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/11/29/797460/businesses-turn-gloomy-for-january/"
+      "url": "https://bworldonline.com/world/2026/11/30/797572/spains-swing-to-the-right-puts-vox-center-stage-on-policy/"
+    },
+    {
+      "title": "Motorists welcome December with new oil price cuts",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/623477/motorists-welcome-december-with-new-oil-price-cuts"
+    },
+    {
+      "title": "Bangladesh garment workers return to factories as protests ease",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/world/2026/11/30/797618/bangladesh-garment-workers-return-to-factories-as-protests-ease/"
     },
     {
       "title": "Poll: November inflation seen cooling to 7.6%",
@@ -43,19 +53,9 @@
       "url": "https://business.inquirer.net/623409/poll-november-inflation-seen-cooling-to-7-6"
     },
     {
-      "title": "Regional neighbors’ higher tariffs may open export window for Philippines",
+      "title": "InstaPay, PESONet transfers hit over P28 trillion as of October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/11/29/797424/regional-neighbors-higher-tariffs-may-open-export-window-for-philippines/"
-    },
-    {
-      "title": "BSP: PH business sentiment deteriorated sharply in Oct",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623407/bsp-ph-business-sentiment-deteriorated-sharply-in-oct"
-    },
-    {
-      "title": "Philippine stock market may see fewer IPOs in 2027",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/11/29/797459/philippine-stock-market-may-see-fewer-ipos-in-2027/"
+      "url": "https://bworldonline.com/banking-finance/2026/11/30/797601/instapay-pesonet-transfers-hit-over-p28-trillion-as-of-october/"
     }
   ],
   "regulation": [
