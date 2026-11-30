@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29",
-  "updatedTime": "11:30 AM",
+  "updated": "2026-11-30",
+  "updatedTime": "11:57 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.69",
-      "note": "Market rate, Nov 28, 11:30 AM.",
+      "value": "₱63.72",
+      "note": "Market rate, Nov 30, 11:32 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "Philippine VP Duterte says resignation ‘out of the question’ amid impeachment trial",
+      "title": "Businesses turn gloomy for January",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/11/27/797277/philippine-vp-duterte-says-resignation-out-of-the-question-amid-impeachment-trial/"
+      "url": "https://bworldonline.com/top-stories/2026/11/29/797460/businesses-turn-gloomy-for-january/"
     },
     {
-      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+      "title": "Poll: November inflation seen cooling to 7.6%",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623398/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024"
+      "url": "https://business.inquirer.net/623409/poll-november-inflation-seen-cooling-to-7-6"
     },
     {
-      "title": "Trade deficit widens to record $6.95B in October",
+      "title": "Regional neighbors’ higher tariffs may open export window for Philippines",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/11/27/797250/trade-deficit-widens-to-record-6-95b-in-october/"
+      "url": "https://bworldonline.com/top-stories/2026/11/29/797424/regional-neighbors-higher-tariffs-may-open-export-window-for-philippines/"
     },
     {
-      "title": "Mandarin Oriental: Like an old friend with a new story to tell",
+      "title": "BSP: PH business sentiment deteriorated sharply in Oct",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623363/mandarin-oriental-like-an-old-friend-with-a-new-story-to-tell"
+      "url": "https://business.inquirer.net/623407/bsp-ph-business-sentiment-deteriorated-sharply-in-oct"
     },
     {
-      "title": "DoST urges shift to technology-driven agriculture amid extreme climate threats",
+      "title": "Philippine stock market may see fewer IPOs in 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/agribusiness/2026/11/27/797301/dost-urges-shift-to-technology-driven-agriculture-amid-extreme-climate-threats/"
+      "url": "https://bworldonline.com/top-stories/2026/11/29/797459/philippine-stock-market-may-see-fewer-ipos-in-2027/"
     }
   ],
   "regulation": [
