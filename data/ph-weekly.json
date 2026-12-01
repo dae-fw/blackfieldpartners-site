@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01",
-  "updatedTime": "7:31 PM",
+  "updated": "2026-12-02",
+  "updatedTime": "2:26 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.72",
-      "note": "Market rate, Dec 1, 7:28 PM.",
+      "value": "₱63.80",
+      "note": "Market rate, Dec 2, 1:48 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "Asia’s factory activity expands, outlook clouded by AI uncertainty",
+      "title": "Philippine factory activity shrinks in Nov.",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/01/797916/asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty/"
+      "url": "https://bworldonline.com/top-stories/2026/12/01/797968/philippine-factory-activity-shrinks-in-nov/"
     },
     {
-      "title": "‘What Keeps the Lights On?’: AboitizPower, DOE, Inquirer bring PH energy story closer to young readers",
+      "title": "PH manufacturing slump deepened in Nov amid weak demand",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623589/what-keeps-the-lights-on-aboitizpower-doe-inquirer-bring-ph-energy-story-closer-to-young-readers"
+      "url": "https://business.inquirer.net/623625/ph-manufacturing-slump-deepened-in-nov-amid-weak-demand"
     },
     {
-      "title": "China imposes export controls on certain robots; Unitree shares plunge",
+      "title": "Philippines to grow below target until ’27",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/01/797915/china-imposes-export-controls-on-certain-robots-unitree-shares-plunge/"
+      "url": "https://bworldonline.com/top-stories/2026/12/01/797967/philippines-to-grow-below-target-until-27/"
     },
     {
-      "title": "ICTSI rout sends PSEi into the red",
+      "title": "PH economy seen facing slow recovery in 2027",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623591/ictsi-rout-sends-psei-into-the-red"
+      "url": "https://business.inquirer.net/623626/ph-economy-seen-facing-slow-recovery-in-2027"
     },
     {
-      "title": "Australia imposes $1,000 onshore visa fee to curb migration, visa overstays",
+      "title": "IT-BPM sector on track to reach $42.3 billion in revenues this year",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/01/797913/australia-imposes-1000-onshore-visa-fee-to-curb-migration-visa-overstays/"
+      "url": "https://bworldonline.com/top-stories/2026/12/01/797966/it-bpm-sector-on-track-to-reach-42-3-billion-in-revenues-this-year/"
     }
   ],
   "regulation": [
