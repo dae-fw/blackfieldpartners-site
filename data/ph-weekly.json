@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30",
-  "updatedTime": "6:53 PM",
+  "updated": "2026-12-01",
+  "updatedTime": "7:31 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.70",
-      "note": "Market rate, Nov 30, 6:49 PM.",
+      "value": "₱63.72",
+      "note": "Market rate, Dec 1, 7:28 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,611.97",
-      "note": "Closed Nov 27, up 2.22%.",
+      "value": "5,568.44",
+      "note": "Closed Dec 1, down 0.78%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Spain’s swing to the right puts Vox center stage on policy",
+      "title": "Asia’s factory activity expands, outlook clouded by AI uncertainty",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/11/30/797572/spains-swing-to-the-right-puts-vox-center-stage-on-policy/"
+      "url": "https://bworldonline.com/world/2026/12/01/797916/asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty/"
     },
     {
-      "title": "Motorists welcome December with new oil price cuts",
+      "title": "‘What Keeps the Lights On?’: AboitizPower, DOE, Inquirer bring PH energy story closer to young readers",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623477/motorists-welcome-december-with-new-oil-price-cuts"
+      "url": "https://business.inquirer.net/623589/what-keeps-the-lights-on-aboitizpower-doe-inquirer-bring-ph-energy-story-closer-to-young-readers"
     },
     {
-      "title": "Bangladesh garment workers return to factories as protests ease",
+      "title": "China imposes export controls on certain robots; Unitree shares plunge",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/11/30/797618/bangladesh-garment-workers-return-to-factories-as-protests-ease/"
+      "url": "https://bworldonline.com/world/2026/12/01/797915/china-imposes-export-controls-on-certain-robots-unitree-shares-plunge/"
     },
     {
-      "title": "Poll: November inflation seen cooling to 7.6%",
+      "title": "ICTSI rout sends PSEi into the red",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623409/poll-november-inflation-seen-cooling-to-7-6"
+      "url": "https://business.inquirer.net/623591/ictsi-rout-sends-psei-into-the-red"
     },
     {
-      "title": "InstaPay, PESONet transfers hit over P28 trillion as of October",
+      "title": "Australia imposes $1,000 onshore visa fee to curb migration, visa overstays",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/banking-finance/2026/11/30/797601/instapay-pesonet-transfers-hit-over-p28-trillion-as-of-october/"
+      "url": "https://bworldonline.com/world/2026/12/01/797913/australia-imposes-1000-onshore-visa-fee-to-curb-migration-visa-overstays/"
     }
   ],
   "regulation": [
@@ -85,12 +85,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "Nov 30",
-      "title": "Bonifacio Day",
-      "type": "Regular holiday",
-      "until": "2026-11-30"
-    },
     {
       "date": "Dec 4",
       "title": "Senate opens amendments to the 2027 budget",
