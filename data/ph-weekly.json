@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02",
-  "updatedTime": "2:26 AM",
+  "updated": "2026-12-03",
+  "updatedTime": "2:01 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.80",
-      "note": "Market rate, Dec 2, 1:48 AM.",
+      "value": "₱63.89",
+      "note": "Market rate, Dec 3, 1:49 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,568.44",
-      "note": "Closed Dec 1, down 0.78%.",
+      "value": "5,539.55",
+      "note": "Closed Dec 2, down 0.52%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Philippine factory activity shrinks in Nov.",
+      "title": "BSP may hike if inflation tops 8%",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/01/797968/philippine-factory-activity-shrinks-in-nov/"
+      "url": "https://bworldonline.com/top-stories/2026/12/02/798311/bsp-may-hike-if-inflation-tops-8/"
     },
     {
-      "title": "PH manufacturing slump deepened in Nov amid weak demand",
+      "title": "STI Q1 profit slips 17% to P514M",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623625/ph-manufacturing-slump-deepened-in-nov-amid-weak-demand"
+      "url": "https://business.inquirer.net/623743/sti-q1-profit-slips-17-to-p514m"
     },
     {
-      "title": "Philippines to grow below target until ’27",
+      "title": "World Bank cuts Philippine growth forecast to 2.5%",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/01/797967/philippines-to-grow-below-target-until-27/"
+      "url": "https://bworldonline.com/top-stories/2026/12/02/798310/world-bank-cuts-philippine-growth-forecast-to-2-5/"
     },
     {
-      "title": "PH economy seen facing slow recovery in 2027",
+      "title": "PSEi extends decline on profit-taking, inflation worries",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623626/ph-economy-seen-facing-slow-recovery-in-2027"
+      "url": "https://business.inquirer.net/623729/psei-extends-decline-on-profit-taking-inflation-worries"
     },
     {
-      "title": "IT-BPM sector on track to reach $42.3 billion in revenues this year",
+      "title": "Electricity bills to fall as ERC lowers FIT-All rate",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/01/797966/it-bpm-sector-on-track-to-reach-42-3-billion-in-revenues-this-year/"
+      "url": "https://bworldonline.com/top-stories/2026/12/02/798309/electricity-bills-to-fall-as-erc-lowers-fit-all-rate/"
     }
   ],
   "regulation": [
