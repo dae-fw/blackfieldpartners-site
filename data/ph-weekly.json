@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-03",
-  "updatedTime": "2:01 AM",
+  "updatedTime": "7:41 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.89",
-      "note": "Market rate, Dec 3, 1:49 AM.",
+      "value": "₱63.88",
+      "note": "Market rate, Dec 3, 5:06 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -38,9 +38,9 @@
       "url": "https://bworldonline.com/top-stories/2026/12/02/798311/bsp-may-hike-if-inflation-tops-8/"
     },
     {
-      "title": "STI Q1 profit slips 17% to P514M",
+      "title": "WB slashes 2026 PH growth forecast to 2.5%",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623743/sti-q1-profit-slips-17-to-p514m"
+      "url": "https://business.inquirer.net/623765/wb-slashes-2026-ph-growth-forecast-to-2-5"
     },
     {
       "title": "World Bank cuts Philippine growth forecast to 2.5%",
@@ -48,9 +48,9 @@
       "url": "https://bworldonline.com/top-stories/2026/12/02/798310/world-bank-cuts-philippine-growth-forecast-to-2-5/"
     },
     {
-      "title": "PSEi extends decline on profit-taking, inflation worries",
+      "title": "Razon group consolidates oil and gas holdings",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623729/psei-extends-decline-on-profit-taking-inflation-worries"
+      "url": "https://business.inquirer.net/623766/razon-group-consolidates-oil-and-gas-holdings"
     },
     {
       "title": "Electricity bills to fall as ERC lowers FIT-All rate",
