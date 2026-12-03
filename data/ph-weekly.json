@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03",
-  "updatedTime": "7:41 AM",
+  "updated": "2026-12-04",
+  "updatedTime": "5:59 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.88",
-      "note": "Market rate, Dec 3, 5:06 AM.",
+      "value": "₱64.07",
+      "note": "Market rate, Dec 4, 1:17 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,539.55",
-      "note": "Closed Dec 2, down 0.52%.",
+      "value": "5,642.88",
+      "note": "Closed Dec 3, up 1.87%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "BSP may hike if inflation tops 8%",
+      "title": "NG debt rises to record P19.95T",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/02/798311/bsp-may-hike-if-inflation-tops-8/"
+      "url": "https://bworldonline.com/top-stories/2026/12/03/798571/ng-debt-rises-to-record-p19-95t/"
     },
     {
-      "title": "WB slashes 2026 PH growth forecast to 2.5%",
+      "title": "PH, US ink 5-yr economic pact to spur investments",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623765/wb-slashes-2026-ph-growth-forecast-to-2-5"
+      "url": "https://business.inquirer.net/624041/ph-us-ink-5-yr-economic-pact-to-spur-investments"
     },
     {
-      "title": "World Bank cuts Philippine growth forecast to 2.5%",
+      "title": "IMF sees Philippine growth at slowest in 17 years, excluding pandemic",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/02/798310/world-bank-cuts-philippine-growth-forecast-to-2-5/"
+      "url": "https://bworldonline.com/top-stories/2026/12/03/798441/imf-sees-philippine-growth-at-slowest-in-17-years-excluding-pandemic/"
     },
     {
-      "title": "Razon group consolidates oil and gas holdings",
+      "title": "IMF also cuts PH growth estimates as economy loses steam",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623766/razon-group-consolidates-oil-and-gas-holdings"
+      "url": "https://business.inquirer.net/623948/imf-also-cuts-ph-growth-estimates-as-economy-loses-steam"
     },
     {
-      "title": "Electricity bills to fall as ERC lowers FIT-All rate",
+      "title": "Philippines’ hot money net inflows hit $130M in October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/02/798309/electricity-bills-to-fall-as-erc-lowers-fit-all-rate/"
+      "url": "https://bworldonline.com/top-stories/2026/12/03/798440/philippines-hot-money-net-inflows-hit-130m-in-october/"
     }
   ],
   "regulation": [
