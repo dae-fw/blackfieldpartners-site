@@ -1,6 +1,29 @@
 (function () {
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Phone menu: a button that opens the top-bar links as a full-width panel.
+  var nav = document.querySelector('nav.tr');
+  if (nav) {
+    var root = document.documentElement;
+    root.classList.add('js-menu');
+    nav.id = nav.id || 'site-nav';
+    var btn = document.createElement('button');
+    btn.className = 'menu-btn'; btn.type = 'button';
+    btn.setAttribute('aria-controls', nav.id); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label', 'Open menu');
+    btn.innerHTML = '<span></span><span></span>';
+    document.body.appendChild(btn);
+    var setMenu = function (open) {
+      root.classList.toggle('menu-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    btn.addEventListener('click', function () { setMenu(!root.classList.contains('menu-open')); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); btn.focus(); } });
+    document.addEventListener('click', function (e) { if (root.classList.contains('menu-open') && !nav.contains(e.target) && !btn.contains(e.target)) setMenu(false); });
+    addEventListener('resize', function () { if (innerWidth > 860) setMenu(false); });
+  }
+
   // Footer year follows the current year in Manila.
   document.querySelectorAll('[data-year]').forEach(function (el) {
     try { el.textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', timeZone: 'Asia/Manila' }); } catch (e) {}

@@ -19,13 +19,21 @@ body::before { content: ""; position: fixed; inset: 0 0 auto 0; height: 66px; ba
 section, header { scroll-margin-top: 66px; }
 .corner { position: fixed; z-index: 5; top: 0; padding: 22px var(--g); color: var(--ink); }
 a.corner:hover { color: var(--accent); }
-.tl { left: 0; font: 400 20px var(--serif); }
+.tl { left: 0; font: 400 24px var(--serif); color: var(--accent); padding-top: 19px; }
+a.tl:hover { color: var(--ink); }
 .tr { right: 0; font-size: 13px; display: flex; gap: 28px; }
 .tr a { padding-bottom: 2px; border-bottom: .5px solid transparent; transition: color .3s, border-color .3s; }
 .tr a:hover { color: var(--accent); border-color: currentColor; }
 .tr a[aria-current="page"] { border-color: currentColor; }
 .tc { left: 50%; transform: translateX(-50%); padding-top: 27px; color: #F5F3EF; opacity: .7; }
 .progress { position: fixed; left: 0; top: 0; height: 1px; width: 100%; background: var(--accent); z-index: 6; transform: scaleX(0); transform-origin: left; }
+
+/* Phone menu: the script adds .js-menu and the button; without it the links stay inline. */
+.menu-btn { display: none; position: fixed; top: 0; right: 0; z-index: 7; width: 64px; height: 66px; padding: 0 var(--g); background: none; border: 0; cursor: pointer; color: var(--ink); }
+.menu-btn span { display: block; width: 24px; height: 1px; background: currentColor; margin: 7px 0 7px auto; transition: transform .4s var(--ease); }
+.menu-open .menu-btn span:first-child { transform: translateY(4px) rotate(45deg); }
+.menu-open .menu-btn span:last-child { transform: translateY(-4px) rotate(-45deg); }
+.menu-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -8px; }
 
 /* Opening */
 /* Top padding clears the fixed bar even when the headline is taller than the window. */
@@ -168,8 +176,17 @@ a.corner:hover { color: var(--accent); }
   .tc { display: none; }
   .tr { gap: 12px; font-size: 12px; }
   .tr .nav-home { display: none; }
-  .tl { font-size: 18px; }
+  .js-menu .menu-btn { display: block; }
+  .js-menu .tr { display: none; }
+  .js-menu.menu-open .tr { display: flex; flex-direction: column; gap: 0; top: 66px; left: 0; right: 0; padding: 8px var(--g) 28px; background: var(--paper); border-bottom: .5px solid var(--rule); font-size: 16px; }
+  .js-menu.menu-open .tr a, .js-menu.menu-open .tr .nav-home { display: block; padding: 16px 0; border-bottom: .5px solid var(--rule); font: 400 26px/1.1 var(--serif); }
+  .js-menu.menu-open .tr a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--rule); }
+  .tl { font-size: 20px; padding-top: 21px; }
   .prose { font-size: 17.5px; }
+}
+@media (max-width: 370px) {
+  .tl { font-size: 18px; }
+  .tr a[href*="this-week"] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
