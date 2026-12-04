@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-04",
-  "updatedTime": "5:59 AM",
+  "updatedTime": "10:45 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.07",
-      "note": "Market rate, Dec 4, 1:17 AM.",
+      "value": "₱64.04",
+      "note": "Market rate, Dec 4, 10:44 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,642.88",
-      "note": "Closed Dec 3, up 1.87%.",
+      "value": "5,589.01",
+      "note": "Closed Dec 4, down 0.95%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
+      "title": "Philippine inflation eases to 7.4% on rate hikes, oil retreat",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/bloomberg/2026/12/04/798769/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat/"
+    },
+    {
+      "title": "Razon-led power distributors record lowest rates in Panay, Negros",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/624052/razon-led-power-distributors-record-lowest-rates-in-panay-negros"
+    },
+    {
       "title": "NG debt rises to record P19.95T",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/03/798571/ng-debt-rises-to-record-p19-95t/"
     },
     {
-      "title": "PH, US ink 5-yr economic pact to spur investments",
+      "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624041/ph-us-ink-5-yr-economic-pact-to-spur-investments"
+      "url": "https://business.inquirer.net/624055/philippine-inflation-eases-to-7-4-pct-in-nov-as-fuel-prices-drop"
     },
     {
       "title": "IMF sees Philippine growth at slowest in 17 years, excluding pandemic",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/03/798441/imf-sees-philippine-growth-at-slowest-in-17-years-excluding-pandemic/"
-    },
-    {
-      "title": "IMF also cuts PH growth estimates as economy loses steam",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/623948/imf-also-cuts-ph-growth-estimates-as-economy-loses-steam"
-    },
-    {
-      "title": "Philippines’ hot money net inflows hit $130M in October",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/03/798440/philippines-hot-money-net-inflows-hit-130m-in-october/"
     }
   ],
   "regulation": [
