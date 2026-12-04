@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-04",
-  "updatedTime": "10:45 AM",
+  "updatedTime": "7:26 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.04",
-      "note": "Market rate, Dec 4, 10:44 AM.",
+      "value": "₱64.12",
+      "note": "Market rate, Dec 4, 7:25 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,589.01",
-      "note": "Closed Dec 4, down 0.95%.",
+      "value": "5,544.68",
+      "note": "Closed Dec 4, down 1.74%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
+      "title": "OECD lowers Philippine growth forecasts for 2026, 2027",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/04/798774/oecd-lowers-philippine-growth-forecasts-for-2026-2027/"
+    },
+    {
+      "title": "7-Eleven hits 5,000-store milestone in Cebu",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/624133/7-eleven-hits-5000-store-milestone-in-cebu"
+    },
+    {
       "title": "Philippine inflation eases to 7.4% on rate hikes, oil retreat",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/bloomberg/2026/12/04/798769/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat/"
     },
     {
-      "title": "Razon-led power distributors record lowest rates in Panay, Negros",
+      "title": "Economic woes drag PSEi below 5,600",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624052/razon-led-power-distributors-record-lowest-rates-in-panay-negros"
+      "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600"
     },
     {
       "title": "NG debt rises to record P19.95T",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/03/798571/ng-debt-rises-to-record-p19-95t/"
-    },
-    {
-      "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624055/philippine-inflation-eases-to-7-4-pct-in-nov-as-fuel-prices-drop"
-    },
-    {
-      "title": "IMF sees Philippine growth at slowest in 17 years, excluding pandemic",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/03/798441/imf-sees-philippine-growth-at-slowest-in-17-years-excluding-pandemic/"
     }
   ],
   "regulation": [
