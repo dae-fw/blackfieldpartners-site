@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04",
-  "updatedTime": "9:51 PM",
+  "updated": "2026-12-05",
+  "updatedTime": "12:05 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.97",
-      "note": "Market rate, Dec 4, 9:51 PM.",
+      "value": "₱64.05",
+      "note": "Market rate, Dec 5, 11:30 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -38,24 +38,24 @@
       "url": "https://bworldonline.com/top-stories/2026/12/04/798774/oecd-lowers-philippine-growth-forecasts-for-2026-2027/"
     },
     {
-      "title": "7-Eleven hits 5,000-store milestone in Cebu",
+      "title": "As inflation cooled in November, BSP seen to turn less hawkish",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624133/7-eleven-hits-5000-store-milestone-in-cebu"
+      "url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish"
+    },
+    {
+      "title": "Government to recalibrate long-term goals after growth setbacks",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/04/798880/government-to-recalibrate-long-term-goals-after-growth-setbacks/"
+    },
+    {
+      "title": "OECD cuts PH ’26 growth forecast to 2.5%",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5"
     },
     {
       "title": "Philippine inflation eases to 7.4% on rate hikes, oil retreat",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/bloomberg/2026/12/04/798769/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat/"
-    },
-    {
-      "title": "Economic woes drag PSEi below 5,600",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600"
-    },
-    {
-      "title": "NG debt rises to record P19.95T",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/03/798571/ng-debt-rises-to-record-p19-95t/"
     }
   ],
   "regulation": [
@@ -85,12 +85,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "Dec 4",
-      "title": "Senate opens amendments to the 2027 budget",
-      "type": "Budget",
-      "until": "2026-12-04"
-    },
     {
       "date": "Dec 8",
       "title": "Feast of the Immaculate Conception",
