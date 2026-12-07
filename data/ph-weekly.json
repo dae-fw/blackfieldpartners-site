@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-07",
-  "updatedTime": "12:01 PM",
+  "updatedTime": "6:51 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
       "value": "₱64.14",
-      "note": "Market rate, Dec 7, 12:01 PM.",
+      "note": "Market rate, Dec 7, 6:25 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,560.69",
-      "note": "Closed Dec 7, up 0.29%.",
+      "value": "5,608.30",
+      "note": "Closed Dec 7, up 1.15%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Oil price swings, El Niño may stall disinflation",
+      "title": "Philippine stocks rise as investors buy bargains",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/"
+      "url": "https://bworldonline.com/stock-market/2026/12/07/799257/philippine-stocks-rise-as-investors-buy-bargains/"
     },
     {
-      "title": "Chinabank chair emeritus Gilbert Dee dies at 91",
+      "title": "Peso sinks to fresh record low ahead of Fed meet",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625246/chinabank-chair-emeritus-gilbert-dee-dies-at-91"
+      "url": "https://business.inquirer.net/625329/peso-sinks-to-fresh-record-low-ahead-of-fed-meet"
     },
     {
-      "title": "Infrastructure project delays to stymie Philippine economy’s rebound",
+      "title": "China touts new era of military  capability as US officers look on",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/"
+      "url": "https://bworldonline.com/world/2026/12/07/799232/china-touts-new-era-of-military-capability-as-us-officers-look-on/"
     },
     {
-      "title": "More BSP rate hikes seen despite softer Nov inflation",
+      "title": "Fuel prices to rise by nearly P3/liter this week",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625037/more-bsp-rate-hikes-seen-despite-softer-nov-inflation"
+      "url": "https://business.inquirer.net/625263/fuel-prices-to-rise-by-nearly-p3-liter-this-week"
     },
     {
-      "title": "BSP unlikely to repeat aggressive rate-hike run during 2022 crisis",
+      "title": "UN raises 2027 aid appeal  to $37 billion as Ebola and  strong El Niño fuel needs",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/"
+      "url": "https://bworldonline.com/world/2026/12/07/799231/un-raises-2027-aid-appeal-to-37-billion-as-ebola-and-strong-el-nino-fuel-needs/"
     }
   ],
   "regulation": [
