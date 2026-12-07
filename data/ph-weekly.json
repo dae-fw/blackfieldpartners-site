@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06",
-  "updatedTime": "11:42 AM",
+  "updated": "2026-12-07",
+  "updatedTime": "12:01 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.05",
-      "note": "Market rate, Dec 6, 11:30 AM.",
+      "value": "₱64.14",
+      "note": "Market rate, Dec 7, 12:01 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,544.68",
-      "note": "Closed Dec 4, down 1.74%.",
+      "value": "5,560.69",
+      "note": "Closed Dec 7, up 0.29%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "OECD lowers Philippine growth forecasts for 2026, 2027",
+      "title": "Oil price swings, El Niño may stall disinflation",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/04/798774/oecd-lowers-philippine-growth-forecasts-for-2026-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/"
     },
     {
-      "title": "Art collecting as philanthropy",
+      "title": "Chinabank chair emeritus Gilbert Dee dies at 91",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624792/art-collecting-as-philanthropy"
+      "url": "https://business.inquirer.net/625246/chinabank-chair-emeritus-gilbert-dee-dies-at-91"
     },
     {
-      "title": "Government to recalibrate long-term goals after growth setbacks",
+      "title": "Infrastructure project delays to stymie Philippine economy’s rebound",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/04/798880/government-to-recalibrate-long-term-goals-after-growth-setbacks/"
+      "url": "https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/"
     },
     {
-      "title": "Points to ponder: When the bully is the boss",
+      "title": "More BSP rate hikes seen despite softer Nov inflation",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/624789/points-to-ponder-when-the-bully-is-the-boss"
+      "url": "https://business.inquirer.net/625037/more-bsp-rate-hikes-seen-despite-softer-nov-inflation"
     },
     {
-      "title": "Philippine inflation eases to 7.4% on rate hikes, oil retreat",
+      "title": "BSP unlikely to repeat aggressive rate-hike run during 2022 crisis",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/bloomberg/2026/12/04/798769/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat/"
+      "url": "https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/"
     }
   ],
   "regulation": [
