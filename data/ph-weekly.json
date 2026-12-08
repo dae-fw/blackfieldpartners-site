@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-08",
-  "updatedTime": "4:01 PM",
+  "updatedTime": "8:41 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.09",
-      "note": "Market rate, Dec 8, 4:01 PM.",
+      "value": "₱64.13",
+      "note": "Market rate, Dec 8, 8:41 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,9 +33,9 @@
   ],
   "headlines": [
     {
-      "title": "Dollar reserves hit 3-month high as of end-November",
+      "title": "Shopee takes 30% of Laguna’s Q3 warehouse take-up",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/07/799438/dollar-reserves-hit-3-month-high-as-of-end-november/"
+      "url": "https://bworldonline.com/corporate/2026/12/08/799610/shopee-takes-30-of-lagunas-q3-warehouse-take-up/"
     },
     {
       "title": "SM rolls out network upgrades in 91 malls",
@@ -43,9 +43,9 @@
       "url": "https://business.inquirer.net/625431/sm-rolls-out-network-upgrades-in-91-malls"
     },
     {
-      "title": "Peso sinks to fresh record low on Fed rate hike bets",
+      "title": "Developers work to clear inventory as industrial demand holds up",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/07/799436/peso-sinks-to-fresh-record-low-on-fed-rate-hike-bets/"
+      "url": "https://bworldonline.com/corporate/2026/12/08/799609/developers-work-to-clear-inventory-as-industrial-demand-holds-up/"
     },
     {
       "title": "New fuel price hikes of nearly P3/L set Dec. 8",
@@ -53,9 +53,9 @@
       "url": "https://business.inquirer.net/625420/new-fuel-price-hikes-of-nearly-p3-l-set-dec-8"
     },
     {
-      "title": "Philippine’ exclusion from new US tariffs may boost 2027 growth",
+      "title": "MPT South expects lower 2027 capex as CALAX nears completion",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/07/799434/philippine-exclusion-from-new-us-tariffs-may-boost-2027-growth/"
+      "url": "https://bworldonline.com/corporate/2026/12/08/799608/mpt-south-expects-lower-2027-capex-as-calax-nears-completion/"
     }
   ],
   "regulation": [
