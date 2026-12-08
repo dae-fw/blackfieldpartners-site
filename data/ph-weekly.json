@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07",
-  "updatedTime": "6:51 PM",
+  "updated": "2026-12-08",
+  "updatedTime": "4:01 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.14",
-      "note": "Market rate, Dec 7, 6:25 PM.",
+      "value": "₱64.09",
+      "note": "Market rate, Dec 8, 4:01 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "Philippine stocks rise as investors buy bargains",
+      "title": "Dollar reserves hit 3-month high as of end-November",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/stock-market/2026/12/07/799257/philippine-stocks-rise-as-investors-buy-bargains/"
+      "url": "https://bworldonline.com/top-stories/2026/12/07/799438/dollar-reserves-hit-3-month-high-as-of-end-november/"
     },
     {
-      "title": "Peso sinks to fresh record low ahead of Fed meet",
+      "title": "SM rolls out network upgrades in 91 malls",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625329/peso-sinks-to-fresh-record-low-ahead-of-fed-meet"
+      "url": "https://business.inquirer.net/625431/sm-rolls-out-network-upgrades-in-91-malls"
     },
     {
-      "title": "China touts new era of military  capability as US officers look on",
+      "title": "Peso sinks to fresh record low on Fed rate hike bets",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/07/799232/china-touts-new-era-of-military-capability-as-us-officers-look-on/"
+      "url": "https://bworldonline.com/top-stories/2026/12/07/799436/peso-sinks-to-fresh-record-low-on-fed-rate-hike-bets/"
     },
     {
-      "title": "Fuel prices to rise by nearly P3/liter this week",
+      "title": "New fuel price hikes of nearly P3/L set Dec. 8",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625263/fuel-prices-to-rise-by-nearly-p3-liter-this-week"
+      "url": "https://business.inquirer.net/625420/new-fuel-price-hikes-of-nearly-p3-l-set-dec-8"
     },
     {
-      "title": "UN raises 2027 aid appeal  to $37 billion as Ebola and  strong El Niño fuel needs",
+      "title": "Philippine’ exclusion from new US tariffs may boost 2027 growth",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/07/799231/un-raises-2027-aid-appeal-to-37-billion-as-ebola-and-strong-el-nino-fuel-needs/"
+      "url": "https://bworldonline.com/top-stories/2026/12/07/799434/philippine-exclusion-from-new-us-tariffs-may-boost-2027-growth/"
     }
   ],
   "regulation": [
