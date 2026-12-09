@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08",
-  "updatedTime": "8:41 PM",
+  "updated": "2026-12-09",
+  "updatedTime": "3:30 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.13",
-      "note": "Market rate, Dec 8, 8:41 PM.",
+      "value": "₱64.12",
+      "note": "Market rate, Dec 9, 3:29 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,608.30",
-      "note": "Closed Dec 7, up 1.15%.",
+      "value": "5,662.43",
+      "note": "Closed Dec 9, up 0.97%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Shopee takes 30% of Laguna’s Q3 warehouse take-up",
+      "title": "AMRO: High inflation, muted investment to drag Philippine economy until 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/corporate/2026/12/08/799610/shopee-takes-30-of-lagunas-q3-warehouse-take-up/"
+      "url": "https://bworldonline.com/top-stories/2026/12/09/799721/amro-high-inflation-muted-investment-to-drag-philippine-economy-until-2027/"
     },
     {
-      "title": "SM rolls out network upgrades in 91 malls",
+      "title": "Jobless Filipinos hit 3.02M in October",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625431/sm-rolls-out-network-upgrades-in-91-malls"
+      "url": "https://business.inquirer.net/625523/jobless-filipinos-hit-3-02m-in-october"
     },
     {
-      "title": "Developers work to clear inventory as industrial demand holds up",
+      "title": "ADB slashes Philippine growth forecasts for 2026, 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/corporate/2026/12/08/799609/developers-work-to-clear-inventory-as-industrial-demand-holds-up/"
+      "url": "https://bworldonline.com/top-stories/2026/12/09/799711/adb-slashes-philippine-growth-forecasts-for-2026-2027/"
     },
     {
-      "title": "New fuel price hikes of nearly P3/L set Dec. 8",
+      "title": "PH economy poised for gradual recovery in 2027, says UA&P",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625420/new-fuel-price-hikes-of-nearly-p3-l-set-dec-8"
+      "url": "https://business.inquirer.net/625446/ph-economy-poised-for-gradual-recovery-in-2027-says-uap"
     },
     {
-      "title": "MPT South expects lower 2027 capex as CALAX nears completion",
+      "title": "Philippine jobless rate rises to 5.7% in October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/corporate/2026/12/08/799608/mpt-south-expects-lower-2027-capex-as-calax-nears-completion/"
+      "url": "https://bworldonline.com/top-stories/2026/12/09/799702/philippine-jobless-rate-rises-to-5-7-in-october/"
     }
   ],
   "regulation": [
@@ -85,12 +85,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "Dec 8",
-      "title": "Feast of the Immaculate Conception",
-      "type": "Special non-working day",
-      "until": "2026-12-08"
-    },
     {
       "date": "Dec 17",
       "title": "BSP Monetary Board policy meeting",
