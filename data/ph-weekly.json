@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-09",
-  "updatedTime": "3:30 PM",
+  "updatedTime": "10:02 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.12",
-      "note": "Market rate, Dec 9, 3:29 PM.",
+      "value": "₱64.11",
+      "note": "Market rate, Dec 9, 10:02 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "AMRO: High inflation, muted investment to drag Philippine economy until 2027",
+      "title": "Philippine jobless rate rises to 3-month high in October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/09/799721/amro-high-inflation-muted-investment-to-drag-philippine-economy-until-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/09/799879/philippine-jobless-rate-rises-to-3-month-high-in-october/"
     },
     {
-      "title": "Jobless Filipinos hit 3.02M in October",
+      "title": "DA-BFAR upgrades facilities, export system",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625523/jobless-filipinos-hit-3-02m-in-october"
+      "url": "https://business.inquirer.net/625559/da-bfar-upgrades-facilities-export-system"
     },
     {
-      "title": "ADB slashes Philippine growth forecasts for 2026, 2027",
+      "title": "ADB sees Philippines among growth laggards in Southeast Asia",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/09/799711/adb-slashes-philippine-growth-forecasts-for-2026-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/09/799878/adb-sees-philippines-among-growth-laggards-in-southeast-asia/"
     },
     {
-      "title": "PH economy poised for gradual recovery in 2027, says UA&P",
+      "title": "PSEi rises on late bargain hunting",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625446/ph-economy-poised-for-gradual-recovery-in-2027-says-uap"
+      "url": "https://business.inquirer.net/625554/psei-rises-on-late-bargain-hunting"
     },
     {
-      "title": "Philippine jobless rate rises to 5.7% in October",
+      "title": "Bank loan growth hits 5-month high in October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/09/799702/philippine-jobless-rate-rises-to-5-7-in-october/"
+      "url": "https://bworldonline.com/top-stories/2026/12/09/799877/bank-loan-growth-hits-5-month-high-in-october/"
     }
   ],
   "regulation": [
