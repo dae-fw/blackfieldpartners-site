@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09",
-  "updatedTime": "10:02 PM",
+  "updated": "2026-12-10",
+  "updatedTime": "7:06 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.11",
-      "note": "Market rate, Dec 9, 10:02 PM.",
+      "value": "₱64.04",
+      "note": "Market rate, Dec 10, 7:05 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,662.43",
-      "note": "Closed Dec 9, up 0.97%.",
+      "value": "5,646.63",
+      "note": "Closed Dec 10, down 0.28%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Philippine jobless rate rises to 3-month high in October",
+      "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/09/799879/philippine-jobless-rate-rises-to-3-month-high-in-october/"
+      "url": "https://bworldonline.com/world/2026/12/10/800050/china-flexes-military-muscle-at-zhuhai-air-show-as-us-rivalry-intensifies/"
     },
     {
-      "title": "DA-BFAR upgrades facilities, export system",
+      "title": "PSEi slips to 5,646 as investors pocket gains",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625559/da-bfar-upgrades-facilities-export-system"
+      "url": "https://business.inquirer.net/625742/psei-slips-to-5646-as-investors-pocket-gains"
     },
     {
-      "title": "ADB sees Philippines among growth laggards in Southeast Asia",
+      "title": "Australia calls for global response to wave of AI-fueled hacks",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/09/799878/adb-sees-philippines-among-growth-laggards-in-southeast-asia/"
+      "url": "https://bworldonline.com/world/2026/12/10/800051/australia-calls-for-global-response-to-wave-of-ai-fueled-hacks/"
     },
     {
-      "title": "PSEi rises on late bargain hunting",
+      "title": "Cebu Pacific caps year with 300M passenger milestone",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625554/psei-rises-on-late-bargain-hunting"
+      "url": "https://business.inquirer.net/625727/cebu-pacific-caps-year-with-300m-passenger-milestone"
     },
     {
-      "title": "Bank loan growth hits 5-month high in October",
+      "title": "PSEi down after two-day climb on Fed decision",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/09/799877/bank-loan-growth-hits-5-month-high-in-october/"
+      "url": "https://bworldonline.com/stock-market/2026/12/10/800098/psei-down-after-two-day-climb-on-fed-decision/"
     }
   ],
   "regulation": [
