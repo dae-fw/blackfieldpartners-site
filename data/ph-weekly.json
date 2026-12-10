@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10",
-  "updatedTime": "7:06 PM",
+  "updated": "2026-12-11",
+  "updatedTime": "12:14 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.04",
-      "note": "Market rate, Dec 10, 7:05 PM.",
+      "value": "₱64.11",
+      "note": "Market rate, Dec 11, 12:11 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,9 +33,19 @@
   ],
   "headlines": [
     {
-      "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies",
+      "title": "FDI inflows surge year on year but slip to 3-month low",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/10/800050/china-flexes-military-muscle-at-zhuhai-air-show-as-us-rivalry-intensifies/"
+      "url": "https://bworldonline.com/top-stories/2026/12/10/800192/fdi-inflows-surge-year-on-year-but-slip-to-3-month-low/"
+    },
+    {
+      "title": "BSP looks into BPI Direct Banko complaints",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/625748/bsp-looks-into-bpi-direct-banko-complaints"
+    },
+    {
+      "title": "Peso may trade at P62 vs dollar by end-2027: think thank",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/10/800191/peso-may-trade-at-p62-vs-dollar-by-end-2027-think-thank/"
     },
     {
       "title": "PSEi slips to 5,646 as investors pocket gains",
@@ -43,19 +53,9 @@
       "url": "https://business.inquirer.net/625742/psei-slips-to-5646-as-investors-pocket-gains"
     },
     {
-      "title": "Australia calls for global response to wave of AI-fueled hacks",
+      "title": "Semirara goes to court to stop government’s coal auction",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/10/800051/australia-calls-for-global-response-to-wave-of-ai-fueled-hacks/"
-    },
-    {
-      "title": "Cebu Pacific caps year with 300M passenger milestone",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625727/cebu-pacific-caps-year-with-300m-passenger-milestone"
-    },
-    {
-      "title": "PSEi down after two-day climb on Fed decision",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/stock-market/2026/12/10/800098/psei-down-after-two-day-climb-on-fed-decision/"
+      "url": "https://bworldonline.com/top-stories/2026/12/10/800190/semirara-goes-to-court-to-stop-governments-coal-auction/"
     }
   ],
   "regulation": [
