@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-11",
-  "updatedTime": "12:14 AM",
+  "updatedTime": "7:55 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.11",
-      "note": "Market rate, Dec 11, 12:11 AM.",
+      "value": "₱63.97",
+      "note": "Market rate, Dec 11, 7:55 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,646.63",
-      "note": "Closed Dec 10, down 0.28%.",
+      "value": "5,574.54",
+      "note": "Closed Dec 11, down 1.28%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "FDI inflows surge year on year but slip to 3-month low",
+      "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/10/800192/fdi-inflows-surge-year-on-year-but-slip-to-3-month-low/"
+      "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december/"
     },
     {
-      "title": "BSP looks into BPI Direct Banko complaints",
+      "title": "PSEi slips below 5,600 as peso hits record low",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625748/bsp-looks-into-bpi-direct-banko-complaints"
+      "url": "https://business.inquirer.net/625991/psei-slips-below-5600-as-peso-hits-record-low"
     },
     {
-      "title": "Peso may trade at P62 vs dollar by end-2027: think thank",
+      "title": "Vista Land on brink of default spotlights $2.4-billion debt",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/10/800191/peso-may-trade-at-p62-vs-dollar-by-end-2027-think-thank/"
+      "url": "https://bworldonline.com/bloomberg/2026/12/11/800333/vista-land-on-brink-of-default-spotlights-2-4-billion-debt/"
     },
     {
-      "title": "PSEi slips to 5,646 as investors pocket gains",
+      "title": "Pag-IBIG MPL releases hit record P89.68B",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/625742/psei-slips-to-5646-as-investors-pocket-gains"
+      "url": "https://business.inquirer.net/625980/pag-ibig-mpl-releases-hit-record-p89-68b"
     },
     {
-      "title": "Semirara goes to court to stop government’s coal auction",
+      "title": "TESDA caravan offers over 1,200 TVET scholarships",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/10/800190/semirara-goes-to-court-to-stop-governments-coal-auction/"
+      "url": "https://bworldonline.com/labor-and-management/2026/12/11/800407/tesda-caravan-offers-over-1200-tvet-scholarships/"
     }
   ],
   "regulation": [
