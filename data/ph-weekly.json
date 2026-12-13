@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12",
-  "updatedTime": "8:11 PM",
+  "updated": "2026-12-13",
+  "updatedTime": "5:54 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
       "value": "₱64.06",
-      "note": "Market rate, Dec 12, 11:30 AM.",
+      "note": "Market rate, Dec 13, 11:30 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,24 +33,24 @@
   ],
   "headlines": [
     {
-      "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
+      "title": "A show of force, of course",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december/"
+      "url": "https://bworldonline.com/velocity/2026/12/13/800465/a-show-of-force-of-course/"
     },
     {
-      "title": "Investing in the frontlines: Unilab Foundation, Iloilo province partner to elevate barangay health workers",
+      "title": "BFAR delivers P36M in boats, gear to Quezon fishing groups",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626201/investing-in-the-frontlines-unilab-foundation-iloilo-province-partner-to-elevate-barangay-health-workers"
+      "url": "https://business.inquirer.net/626264/bfar-delivers-p36m-in-boats-gear-to-quezon-fishing-groups"
     },
     {
-      "title": "Vista Land on brink of default spotlights $2.4-billion debt",
+      "title": "BMW rolls out Neue Klasse in PHL",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/bloomberg/2026/12/11/800333/vista-land-on-brink-of-default-spotlights-2-4-billion-debt/"
+      "url": "https://bworldonline.com/velocity/2026/12/13/800463/bmw-rolls-out-neue-klasse-in-phl/"
     },
     {
-      "title": "Diesel on track for new rollback Dec. 15",
+      "title": "Asean community finds common ground under PH leadership",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626195/diesel-on-track-for-new-rollback-dec-15"
+      "url": "https://business.inquirer.net/626211/asean-community-finds-common-ground-under-ph-leadership"
     },
     {
       "title": "TESDA caravan offers over 1,200 TVET scholarships",
