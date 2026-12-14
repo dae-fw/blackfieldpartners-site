@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14",
-  "updatedTime": "6:30 PM",
+  "updated": "2026-12-15",
+  "updatedTime": "12:42 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.12",
-      "note": "Market rate, Dec 14, 6:29 PM.",
+      "value": "₱64.07",
+      "note": "Market rate, Dec 15, 12:39 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,9 +33,19 @@
   ],
   "headlines": [
     {
-      "title": "Northwest China quake  kills at least 61, damages  thousands of houses",
+      "title": "Water, power rates to go up in 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/14/800845/northwest-china-quake-kills-at-least-61-damages-thousands-of-houses/"
+      "url": "https://bworldonline.com/top-stories/2026/12/14/801063/water-power-rates-to-go-up-in-2027/"
+    },
+    {
+      "title": "BIR suspends tax audits Dec. 16 to Jan. 15, 2027",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/626508/bir-suspends-tax-audits-dec-16-to-jan-15-2027"
+    },
+    {
+      "title": "VP Duterte’s impeachment  verdict puts reforms, biz confidence in focus",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/14/801059/vp-dutertes-impeachment-verdict-puts-reforms-biz-confidence-in-focus/"
     },
     {
       "title": "Late bargain hunting nudges PSEi above 5,500",
@@ -43,19 +53,9 @@
       "url": "https://business.inquirer.net/626504/late-bargain-hunting-nudges-psei-above-5500"
     },
     {
-      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+      "title": "BSP faces difficult policy trade-off from climate shocks",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/14/800836/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran/"
-    },
-    {
-      "title": "CIDG steps up war on illegal cigarette networks",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626484/cidg-steps-up-war-on-illegal-cigarette-networks"
-    },
-    {
-      "title": "Northeast monsoon, easterlies to bring rain over PHL",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/12/14/800897/northeast-monsoon-easterlies-to-bring-rain-over-phl/"
+      "url": "https://bworldonline.com/top-stories/2026/12/14/801056/bsp-faces-difficult-policy-trade-off-from-climate-shocks/"
     }
   ],
   "regulation": [
