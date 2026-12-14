@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13",
-  "updatedTime": "5:54 PM",
+  "updated": "2026-12-14",
+  "updatedTime": "6:30 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.06",
-      "note": "Market rate, Dec 13, 11:30 AM.",
+      "value": "₱64.12",
+      "note": "Market rate, Dec 14, 6:29 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,574.54",
-      "note": "Closed Dec 11, down 1.28%.",
+      "value": "5,580.13",
+      "note": "Closed Dec 14, up 0.10%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "A show of force, of course",
+      "title": "Northwest China quake  kills at least 61, damages  thousands of houses",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/velocity/2026/12/13/800465/a-show-of-force-of-course/"
+      "url": "https://bworldonline.com/world/2026/12/14/800845/northwest-china-quake-kills-at-least-61-damages-thousands-of-houses/"
     },
     {
-      "title": "BFAR delivers P36M in boats, gear to Quezon fishing groups",
+      "title": "Late bargain hunting nudges PSEi above 5,500",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626264/bfar-delivers-p36m-in-boats-gear-to-quezon-fishing-groups"
+      "url": "https://business.inquirer.net/626504/late-bargain-hunting-nudges-psei-above-5500"
     },
     {
-      "title": "BMW rolls out Neue Klasse in PHL",
+      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/velocity/2026/12/13/800463/bmw-rolls-out-neue-klasse-in-phl/"
+      "url": "https://bworldonline.com/world/2026/12/14/800836/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran/"
     },
     {
-      "title": "Asean community finds common ground under PH leadership",
+      "title": "CIDG steps up war on illegal cigarette networks",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626211/asean-community-finds-common-ground-under-ph-leadership"
+      "url": "https://business.inquirer.net/626484/cidg-steps-up-war-on-illegal-cigarette-networks"
     },
     {
-      "title": "TESDA caravan offers over 1,200 TVET scholarships",
+      "title": "Northeast monsoon, easterlies to bring rain over PHL",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/labor-and-management/2026/12/11/800407/tesda-caravan-offers-over-1200-tvet-scholarships/"
+      "url": "https://bworldonline.com/the-nation/2026/12/14/800897/northeast-monsoon-easterlies-to-bring-rain-over-phl/"
     }
   ],
   "regulation": [
