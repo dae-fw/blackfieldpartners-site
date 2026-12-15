@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15",
-  "updatedTime": "12:42 AM",
+  "updated": "2026-12-16",
+  "updatedTime": "12:25 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.07",
-      "note": "Market rate, Dec 15, 12:39 AM.",
+      "value": "₱63.87",
+      "note": "Market rate, Dec 16, 12:22 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,580.13",
-      "note": "Closed Dec 14, up 0.10%.",
+      "value": "5,604.59",
+      "note": "Closed Dec 15, up 0.44%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Water, power rates to go up in 2027",
+      "title": "Fastest rise in nine months: Cash remittances jump 3% in October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/14/801063/water-power-rates-to-go-up-in-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/15/801375/fastest-rise-in-nine-months-cash-remittances-jump-3-in-october/"
     },
     {
-      "title": "BIR suspends tax audits Dec. 16 to Jan. 15, 2027",
+      "title": "PhilRatings, PDEx verify Vista Land bond payment",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626508/bir-suspends-tax-audits-dec-16-to-jan-15-2027"
+      "url": "https://business.inquirer.net/626791/philratings-pdex-verify-vista-land-bond-payment"
     },
     {
-      "title": "VP Duterte’s impeachment  verdict puts reforms, biz confidence in focus",
+      "title": "ANZ slashes Philippine growth forecasts until 2028",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/14/801059/vp-dutertes-impeachment-verdict-puts-reforms-biz-confidence-in-focus/"
+      "url": "https://bworldonline.com/top-stories/2026/12/15/801373/anz-slashes-philippine-growth-forecasts-until-2028/"
     },
     {
-      "title": "Late bargain hunting nudges PSEi above 5,500",
+      "title": "Samsung Finance powered by Home Credit makes Galaxy ownership more accessible to Filipinos",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626504/late-bargain-hunting-nudges-psei-above-5500"
+      "url": "https://business.inquirer.net/626647/samsung-finance-powered-by-home-credit-makes-galaxy-ownership-more-accessible-to-filipinos"
     },
     {
-      "title": "BSP faces difficult policy trade-off from climate shocks",
+      "title": "P7.2-trillion budget ready for ratification",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/14/801056/bsp-faces-difficult-policy-trade-off-from-climate-shocks/"
+      "url": "https://bworldonline.com/top-stories/2026/12/15/801372/p7-2-trillion-budget-ready-for-ratification/"
     }
   ],
   "regulation": [
