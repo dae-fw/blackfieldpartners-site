@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-16",
-  "updatedTime": "5:03 AM",
+  "updatedTime": "6:05 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.80",
-      "note": "Market rate, Dec 16, 4:53 AM.",
+      "value": "₱63.95",
+      "note": "Market rate, Dec 16, 6:03 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,604.59",
-      "note": "Closed Dec 15, up 0.44%.",
+      "value": "5,522.55",
+      "note": "Closed Dec 16, down 1.46%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
+      "title": "Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/the-nation/2026/12/16/801547/philippine-vp-duterte-believes-she-has-proved-her-innocence-ahead-of-impeachment-verdict-spokesperson-says/"
+    },
+    {
+      "title": "PSEi ends 2-day rally as investors await BSP decision",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/626844/psei-ends-2-day-rally-as-investors-await-bsp-decision"
+    },
+    {
+      "title": "Holiday spirit proving no match for stagflation in Philippines",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/bloomberg/2026/12/16/801524/holiday-spirit-proving-no-match-for-stagflation-in-philippines/"
+    },
+    {
+      "title": "More Power maps out wider reach across Iloilo",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/626840/more-power-maps-out-wider-reach-across-iloilo"
+    },
+    {
       "title": "Fastest rise in nine months: Cash remittances jump 3% in October",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/15/801375/fastest-rise-in-nine-months-cash-remittances-jump-3-in-october/"
-    },
-    {
-      "title": "People, not technology, must drive business success",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626695/people-not-technology-must-drive-business-success"
-    },
-    {
-      "title": "ANZ slashes Philippine growth forecasts until 2028",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/15/801373/anz-slashes-philippine-growth-forecasts-until-2028/"
-    },
-    {
-      "title": "Investors brace for twin tests: BSP,  Sara trial decisions",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626652/investors-brace-for-twin-tests-bsp-sara-trial-decisions"
-    },
-    {
-      "title": "P7.2-trillion budget ready for ratification",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/15/801372/p7-2-trillion-budget-ready-for-ratification/"
     }
   ],
   "regulation": [
