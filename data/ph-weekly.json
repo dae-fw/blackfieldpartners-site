@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-16",
-  "updatedTime": "6:05 PM",
+  "updatedTime": "9:03 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱63.95",
-      "note": "Market rate, Dec 16, 6:03 PM.",
+      "value": "₱64.01",
+      "note": "Market rate, Dec 16, 9:03 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,9 +33,9 @@
   ],
   "headlines": [
     {
-      "title": "Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says",
+      "title": "Runway expansions seen as key to cutting airfares, boosting travel",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/12/16/801547/philippine-vp-duterte-believes-she-has-proved-her-innocence-ahead-of-impeachment-verdict-spokesperson-says/"
+      "url": "https://bworldonline.com/economy/2026/12/16/801718/runway-expansions-seen-as-key-to-cutting-airfares-boosting-travel/"
     },
     {
       "title": "PSEi ends 2-day rally as investors await BSP decision",
@@ -43,9 +43,9 @@
       "url": "https://business.inquirer.net/626844/psei-ends-2-day-rally-as-investors-await-bsp-decision"
     },
     {
-      "title": "Holiday spirit proving no match for stagflation in Philippines",
+      "title": "Joy Foods to build food hub in Clark Freeport",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/bloomberg/2026/12/16/801524/holiday-spirit-proving-no-match-for-stagflation-in-philippines/"
+      "url": "https://bworldonline.com/economy/2026/12/16/801717/joy-foods-to-build-food-hub-in-clark-freeport/"
     },
     {
       "title": "More Power maps out wider reach across Iloilo",
@@ -53,9 +53,9 @@
       "url": "https://business.inquirer.net/626840/more-power-maps-out-wider-reach-across-iloilo"
     },
     {
-      "title": "Fastest rise in nine months: Cash remittances jump 3% in October",
+      "title": "Milk output may hit 50M liters by end of 2026, boosted by school feeding",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/15/801375/fastest-rise-in-nine-months-cash-remittances-jump-3-in-october/"
+      "url": "https://bworldonline.com/economy/2026/12/16/801716/milk-output-may-hit-50m-liters-by-end-of-2026-boosted-by-school-feeding/"
     }
   ],
   "regulation": [
