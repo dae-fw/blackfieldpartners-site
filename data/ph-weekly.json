@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16",
-  "updatedTime": "9:03 PM",
+  "updated": "2026-12-17",
+  "updatedTime": "11:02 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.01",
-      "note": "Market rate, Dec 16, 9:03 PM.",
+      "value": "₱64.14",
+      "note": "Market rate, Dec 17, 11:02 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,522.55",
-      "note": "Closed Dec 16, down 1.46%.",
+      "value": "5,566.50",
+      "note": "Closed Dec 17, up 0.80%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Runway expansions seen as key to cutting airfares, boosting travel",
+      "title": "Property lending may pick up in ’27",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/economy/2026/12/16/801718/runway-expansions-seen-as-key-to-cutting-airfares-boosting-travel/"
+      "url": "https://bworldonline.com/top-stories/2026/12/16/801669/property-lending-may-pick-up-in-27/"
     },
     {
-      "title": "PSEi ends 2-day rally as investors await BSP decision",
+      "title": "Binance sees strong chance of PH operations in 2027",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626844/psei-ends-2-day-rally-as-investors-await-bsp-decision"
+      "url": "https://business.inquirer.net/626946/binance-sees-strong-chance-of-ph-operations-in-2027"
     },
     {
-      "title": "Joy Foods to build food hub in Clark Freeport",
+      "title": "Bank assets hit new high at end-October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/economy/2026/12/16/801717/joy-foods-to-build-food-hub-in-clark-freeport/"
+      "url": "https://bworldonline.com/top-stories/2026/12/16/801668/bank-assets-hit-new-high-at-end-october/"
     },
     {
-      "title": "More Power maps out wider reach across Iloilo",
+      "title": "Rice, onion overpricing flagged by agri chief",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626840/more-power-maps-out-wider-reach-across-iloilo"
+      "url": "https://business.inquirer.net/626860/rice-onion-overpricing-flagged-by-agri-chief"
     },
     {
-      "title": "Milk output may hit 50M liters by end of 2026, boosted by school feeding",
+      "title": "El Niño to keep spot power prices above P10/kWh",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/economy/2026/12/16/801716/milk-output-may-hit-50m-liters-by-end-of-2026-boosted-by-school-feeding/"
+      "url": "https://bworldonline.com/top-stories/2026/12/16/801667/el-nino-to-keep-spot-power-prices-above-p10-kwh/"
     }
   ],
   "regulation": [
