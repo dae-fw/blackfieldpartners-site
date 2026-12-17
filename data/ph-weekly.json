@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-17",
-  "updatedTime": "11:02 AM",
+  "updatedTime": "3:57 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.14",
-      "note": "Market rate, Dec 17, 11:02 AM.",
+      "value": "₱64.16",
+      "note": "Market rate, Dec 17, 3:57 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,566.50",
-      "note": "Closed Dec 17, up 0.80%.",
+      "value": "5,560.05",
+      "note": "Closed Dec 17, up 0.68%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
+      "title": "BSP caps 2026 with fifth straight rate hike",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/17/801912/bsp-caps-2026-with-fifth-straight-rate-hike/"
+    },
+    {
+      "title": "Best Employers: Recognizing companies that put people first",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/626957/best-employers-recognizing-companies-that-put-people-first-2"
+    },
+    {
+      "title": "Philippine Senate convenes for make-or-break ruling in VP Duterte impeachment trial",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/the-nation/2026/12/17/801836/philippine-senate-convenes-for-make-or-break-ruling-in-vp-duterte-impeachment-trial/"
+    },
+    {
+      "title": "BSP delivers fresh rate hike to fight inflation",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/626952/bsp-delivers-fresh-rate-hike-to-fight-inflation"
+    },
+    {
       "title": "Property lending may pick up in ’27",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/16/801669/property-lending-may-pick-up-in-27/"
-    },
-    {
-      "title": "Binance sees strong chance of PH operations in 2027",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626946/binance-sees-strong-chance-of-ph-operations-in-2027"
-    },
-    {
-      "title": "Bank assets hit new high at end-October",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/16/801668/bank-assets-hit-new-high-at-end-october/"
-    },
-    {
-      "title": "Rice, onion overpricing flagged by agri chief",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626860/rice-onion-overpricing-flagged-by-agri-chief"
-    },
-    {
-      "title": "El Niño to keep spot power prices above P10/kWh",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/16/801667/el-nino-to-keep-spot-power-prices-above-p10-kwh/"
     }
   ],
   "regulation": [
