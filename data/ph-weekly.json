@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-17",
-  "updatedTime": "3:57 PM",
+  "updatedTime": "10:53 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.16",
-      "note": "Market rate, Dec 17, 3:57 PM.",
+      "value": "₱64.13",
+      "note": "Market rate, Dec 17, 10:47 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "BSP caps 2026 with fifth straight rate hike",
+      "title": "BSP hikes rates amid inflation fight",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/17/801912/bsp-caps-2026-with-fifth-straight-rate-hike/"
+      "url": "https://bworldonline.com/top-stories/2026/12/17/802043/bsp-hikes-rates-amid-inflation-fight/"
     },
     {
-      "title": "Best Employers: Recognizing companies that put people first",
+      "title": "Ramon Ang slated for Semirara coal takeover",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626957/best-employers-recognizing-companies-that-put-people-first-2"
+      "url": "https://business.inquirer.net/626961/ramon-ang-slated-for-semirara-coal-takeover"
     },
     {
-      "title": "Philippine Senate convenes for make-or-break ruling in VP Duterte impeachment trial",
+      "title": "DBM pins growth hopes on infrastructure rebound",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/12/17/801836/philippine-senate-convenes-for-make-or-break-ruling-in-vp-duterte-impeachment-trial/"
+      "url": "https://bworldonline.com/top-stories/2026/12/17/802041/dbm-pins-growth-hopes-on-infrastructure-rebound/"
     },
     {
-      "title": "BSP delivers fresh rate hike to fight inflation",
+      "title": "PSEi rebounds on bargain hunting",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/626952/bsp-delivers-fresh-rate-hike-to-fight-inflation"
+      "url": "https://business.inquirer.net/626964/psei-rebounds-on-bargain-hunting-5"
     },
     {
-      "title": "Property lending may pick up in ’27",
+      "title": "Holiday banking outages threaten financial inclusion",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/16/801669/property-lending-may-pick-up-in-27/"
+      "url": "https://bworldonline.com/top-stories/2026/12/17/802040/holiday-banking-outages-threaten-financial-inclusion/"
     }
   ],
   "regulation": [
