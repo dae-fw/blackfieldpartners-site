@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19",
-  "updatedTime": "9:54 AM",
+  "updated": "2026-12-20",
+  "updatedTime": "9:42 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.10",
-      "note": "Market rate, Dec 19, 9:13 AM.",
+      "value": "₱64.17",
+      "note": "Market rate, Dec 19, 11:30 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -38,9 +38,9 @@
       "url": "https://bworldonline.com/top-stories/2026/12/18/802227/more-filipino-consumers-turn-pessimistic-for-2027/"
     },
     {
-      "title": "BSP: Corruption, inflation, sink Q4 consumer confidence",
+      "title": "Father Time always wins. Your window is still open",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627126/bsp-corruption-inflation-sink-q4-consumer-confidence"
+      "url": "https://business.inquirer.net/627387/father-time-always-wins-your-window-is-still-open"
     },
     {
       "title": "Philippines posts highest ever BoP surplus in November",
@@ -48,9 +48,9 @@
       "url": "https://bworldonline.com/top-stories/2026/12/18/802211/philippines-posts-highest-ever-bop-surplus-in-november/"
     },
     {
-      "title": "PH posted record BOP surplus in Nov",
+      "title": "Nearly half of PH cyberattacks AI-amplified, Cisco study shows",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627127/ph-posted-record-bop-surplus-in-nov"
+      "url": "https://business.inquirer.net/627385/nearly-half-of-ph-cyberattacks-ai-amplified-cisco-study-shows"
     },
     {
       "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
