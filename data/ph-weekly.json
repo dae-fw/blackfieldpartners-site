@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20",
-  "updatedTime": "9:42 AM",
+  "updated": "2026-12-21",
+  "updatedTime": "9:51 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.17",
-      "note": "Market rate, Dec 19, 11:30 AM.",
+      "value": "₱64.18",
+      "note": "Market rate, Dec 21, 9:51 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,597.12",
-      "note": "Closed Dec 18, up 0.67%.",
+      "value": "5,607.87",
+      "note": "Closed Dec 21, up 0.19%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "More Filipino consumers turn pessimistic for 2027",
+      "title": "BSP tightening still not over as price pressures linger",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/18/802227/more-filipino-consumers-turn-pessimistic-for-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/20/802477/bsp-tightening-still-not-over-as-price-pressures-linger/"
     },
     {
-      "title": "Father Time always wins. Your window is still open",
+      "title": "BSP rate hiking cycle may not be over just yet, analysts say",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627387/father-time-always-wins-your-window-is-still-open"
+      "url": "https://business.inquirer.net/627442/bsp-rate-hiking-cycle-may-not-be-over-just-yet-analysts-say"
     },
     {
-      "title": "Philippines posts highest ever BoP surplus in November",
+      "title": "Foreign e-commerce platforms squeeze Philippine retailers",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/18/802211/philippines-posts-highest-ever-bop-surplus-in-november/"
+      "url": "https://bworldonline.com/top-stories/2026/12/20/802476/foreign-e-commerce-platforms-squeeze-philippine-retailers/"
     },
     {
-      "title": "Nearly half of PH cyberattacks AI-amplified, Cisco study shows",
+      "title": "BSP urges transparency on banking disruptions",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627385/nearly-half-of-ph-cyberattacks-ai-amplified-cisco-study-shows"
+      "url": "https://business.inquirer.net/627433/bsp-urges-transparency-on-banking-disruptions"
     },
     {
-      "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+      "title": "BSP tells banks, e-wallets to issue timely service disruption notices",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/12/18/802204/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes/"
+      "url": "https://bworldonline.com/top-stories/2026/12/20/802478/bsp-tells-banks-e-wallets-to-issue-timely-service-disruption-notices/"
     }
   ],
   "regulation": [
