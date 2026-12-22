@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-22",
-  "updatedTime": "11:41 AM",
+  "updatedTime": "4:19 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.22",
-      "note": "Market rate, Dec 22, 11:41 AM.",
+      "value": "₱64.13",
+      "note": "Market rate, Dec 22, 4:19 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,577.65",
-      "note": "Closed Dec 22, up 0.90%.",
+      "value": "5,595.25",
+      "note": "Closed Dec 22, up 1.22%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
+      "title": "Holiday surge, cyber threats expose Philippine banks’ technology gaps",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/bloomberg/2026/12/22/802853/holiday-surge-cyber-threats-expose-philippine-banks-technology-gaps/"
+    },
+    {
+      "title": "Philippine car sales slumped 15% in November",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/627658/philippine-car-sales-slumped-15-in-november"
+    },
+    {
       "title": "DBM to work through holidays to review 2027 budget bill",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/22/802824/dbm-to-work-through-holidays-to-review-2027-budget-bill/"
     },
     {
-      "title": "Peso falls to new record low of 64.237 vs greenback",
+      "title": "SMC offers P15-B signing bonus for Semirara deal",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627576/peso-falls-to-new-record-low-of-64-237-vs-greenback"
+      "url": "https://business.inquirer.net/627654/smc-offers-p15-b-signing-bonus-for-semirara-deal"
     },
     {
       "title": "IMF: Oil shocks to swell Philippines’ current account gap",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/21/802754/imf-oil-shocks-to-swell-philippines-current-account-gap/"
-    },
-    {
-      "title": "DTI signs guidelines on EV perks",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627572/dti-signs-guidelines-on-ev-perks"
-    },
-    {
-      "title": "BSP says cyberattacks, infrastructure gaps behind recent banking disruptions",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/21/802751/bsp-says-cyberattacks-infrastructure-gaps-behind-recent-banking-disruptions/"
     }
   ],
   "regulation": [
