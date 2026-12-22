@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21",
-  "updatedTime": "4:15 PM",
+  "updated": "2026-12-22",
+  "updatedTime": "11:41 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.23",
-      "note": "Market rate, Dec 21, 4:15 PM.",
+      "value": "₱64.22",
+      "note": "Market rate, Dec 22, 11:41 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,527.63",
-      "note": "Closed Dec 21, down 1.24%.",
+      "value": "5,577.65",
+      "note": "Closed Dec 22, up 0.90%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Marcos nominates Senator Sotto as vice-president",
+      "title": "DBM to work through holidays to review 2027 budget bill",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/21/802507/marcos-nominates-senator-sotto-as-vice-president/"
+      "url": "https://bworldonline.com/top-stories/2026/12/22/802824/dbm-to-work-through-holidays-to-review-2027-budget-bill/"
     },
     {
-      "title": "Peppermint, CHMF extend healthcare tech partnership",
+      "title": "Peso falls to new record low of 64.237 vs greenback",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627514/peppermint-chmf-extend-healthcare-tech-partnership"
+      "url": "https://business.inquirer.net/627576/peso-falls-to-new-record-low-of-64-237-vs-greenback"
     },
     {
-      "title": "BSP tightening still not over as price pressures linger",
+      "title": "IMF: Oil shocks to swell Philippines’ current account gap",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/20/802477/bsp-tightening-still-not-over-as-price-pressures-linger/"
+      "url": "https://bworldonline.com/top-stories/2026/12/21/802754/imf-oil-shocks-to-swell-philippines-current-account-gap/"
     },
     {
-      "title": "Oil rollbacks greet motorists in Christmas week",
+      "title": "DTI signs guidelines on EV perks",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627507/oil-rollbacks-greet-motorists-in-christmas-week"
+      "url": "https://business.inquirer.net/627572/dti-signs-guidelines-on-ev-perks"
     },
     {
-      "title": "Foreign e-commerce platforms squeeze Philippine retailers",
+      "title": "BSP says cyberattacks, infrastructure gaps behind recent banking disruptions",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/20/802476/foreign-e-commerce-platforms-squeeze-philippine-retailers/"
+      "url": "https://bworldonline.com/top-stories/2026/12/21/802751/bsp-says-cyberattacks-infrastructure-gaps-behind-recent-banking-disruptions/"
     }
   ],
   "regulation": [
