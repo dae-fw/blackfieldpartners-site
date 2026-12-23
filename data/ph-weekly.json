@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-23",
-  "updatedTime": "11:07 AM",
+  "updatedTime": "4:09 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.13",
-      "note": "Market rate, Dec 23, 11:06 AM.",
+      "value": "₱64.22",
+      "note": "Market rate, Dec 23, 4:09 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,17 +25,27 @@
     },
     {
       "label": "PSE index",
-      "value": "5,593.51",
-      "note": "Closed Dec 23, down 0.03%.",
+      "value": "5,662.67",
+      "note": "Closed Dec 23, up 1.20%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Gov’t eyes P1.3 trillion in domestic borrowings in Q1",
+      "title": "Infrastructure spending up for second straight month in October",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/22/803013/govt-eyes-p1-3-trillion-in-domestic-borrowings-in-q1/"
+      "url": "https://bworldonline.com/top-stories/2026/12/23/803113/infrastructure-spending-up-for-second-straight-month-in-october/"
+    },
+    {
+      "title": "Primelectric slashes Bohol power rates, energizes more Negros areas",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/627743/primelectric-slashes-bohol-power-rates-energizes-more-negros-areas"
+    },
+    {
+      "title": "Philippine businesses turn upbeat for 2027",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/23/803102/philippine-businesses-turn-upbeat-for-2027/"
     },
     {
       "title": "Peso touches new low as dollar strength persists",
@@ -43,19 +53,9 @@
       "url": "https://business.inquirer.net/627688/peso-touches-new-low-as-dollar-strength-persists"
     },
     {
-      "title": "Strong dollar, oil risks to derail peso recovery, says MUFG",
+      "title": "Bicam panel approves P7.2-trillion 2027 budget report",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/22/803011/strong-dollar-oil-risks-to-derail-peso-recovery-says-mufg/"
-    },
-    {
-      "title": "PH auto sales continued to lose steam in November",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627693/ph-auto-sales-continued-to-lose-steam-in-november"
-    },
-    {
-      "title": "DBM to work through holidays to review 2027 budget bill",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/22/802824/dbm-to-work-through-holidays-to-review-2027-budget-bill/"
+      "url": "https://bworldonline.com/the-nation/2026/12/23/803095/bicam-panel-approves-p7-2-trillion-2027-budget-report/"
     }
   ],
   "regulation": [
