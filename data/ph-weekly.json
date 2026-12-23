@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22",
-  "updatedTime": "4:19 PM",
+  "updated": "2026-12-23",
+  "updatedTime": "11:07 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
       "value": "₱64.13",
-      "note": "Market rate, Dec 22, 4:19 PM.",
+      "note": "Market rate, Dec 23, 11:06 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,595.25",
-      "note": "Closed Dec 22, up 1.22%.",
+      "value": "5,593.51",
+      "note": "Closed Dec 23, down 0.03%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Holiday surge, cyber threats expose Philippine banks’ technology gaps",
+      "title": "Gov’t eyes P1.3 trillion in domestic borrowings in Q1",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/bloomberg/2026/12/22/802853/holiday-surge-cyber-threats-expose-philippine-banks-technology-gaps/"
+      "url": "https://bworldonline.com/top-stories/2026/12/22/803013/govt-eyes-p1-3-trillion-in-domestic-borrowings-in-q1/"
     },
     {
-      "title": "Philippine car sales slumped 15% in November",
+      "title": "Peso touches new low as dollar strength persists",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627658/philippine-car-sales-slumped-15-in-november"
+      "url": "https://business.inquirer.net/627688/peso-touches-new-low-as-dollar-strength-persists"
+    },
+    {
+      "title": "Strong dollar, oil risks to derail peso recovery, says MUFG",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/22/803011/strong-dollar-oil-risks-to-derail-peso-recovery-says-mufg/"
+    },
+    {
+      "title": "PH auto sales continued to lose steam in November",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/627693/ph-auto-sales-continued-to-lose-steam-in-november"
     },
     {
       "title": "DBM to work through holidays to review 2027 budget bill",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/22/802824/dbm-to-work-through-holidays-to-review-2027-budget-bill/"
-    },
-    {
-      "title": "SMC offers P15-B signing bonus for Semirara deal",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627654/smc-offers-p15-b-signing-bonus-for-semirara-deal"
-    },
-    {
-      "title": "IMF: Oil shocks to swell Philippines’ current account gap",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/21/802754/imf-oil-shocks-to-swell-philippines-current-account-gap/"
     }
   ],
   "regulation": [
