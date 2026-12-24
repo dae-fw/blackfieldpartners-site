@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-24",
-  "updatedTime": "11:01 AM",
+  "updatedTime": "4:07 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.00",
-      "note": "Market rate, Dec 24, 10:55 AM.",
+      "value": "₱64.08",
+      "note": "Market rate, Dec 24, 4:05 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
