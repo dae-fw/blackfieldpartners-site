@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24",
-  "updatedTime": "4:07 PM",
+  "updated": "2026-12-25",
+  "updatedTime": "10:54 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.08",
-      "note": "Market rate, Dec 24, 4:05 PM.",
+      "value": "₱64.16",
+      "note": "Market rate, Dec 25, 10:33 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -38,9 +38,9 @@
       "url": "https://bworldonline.com/top-stories/2026/12/23/803202/ng-budget-deficit-balloons-in-november/"
     },
     {
-      "title": "Gov’t sustains rebound in infra spending",
+      "title": "BOC implements Marcos’ suspension of LPG, kerosene excise taxes",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627780/govt-sustains-rebound-in-infra-spending"
+      "url": "https://business.inquirer.net/627947/boc-implements-marcos-suspension-of-lpg-kerosene-excise-taxes"
     },
     {
       "title": "Residential property prices rise at fastest pace since mid-2025",
@@ -48,9 +48,9 @@
       "url": "https://bworldonline.com/top-stories/2026/12/23/803177/residential-property-prices-rise-at-fastest-pace-since-mid-2025/"
     },
     {
-      "title": "DITO settles P7.6-B overdue interest via shareholder loan",
+      "title": "‘Nonessential’ spending of gov’t agencies under DBM scrutiny",
       "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627775/dito-settles-p7-6-b-overdue-interest-via-shareholder-loan"
+      "url": "https://business.inquirer.net/627859/nonessential-spending-of-govt-agencies-under-dbm-scrutiny"
     },
     {
       "title": "PHL may operate under reenacted budget for 3-4 days in 2027",
