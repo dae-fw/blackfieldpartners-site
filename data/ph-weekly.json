@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27",
-  "updatedTime": "10:17 AM",
+  "updated": "2026-12-28",
+  "updatedTime": "10:41 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.06",
-      "note": "Market rate, Dec 26, 12:31 PM.",
+      "value": "₱64.20",
+      "note": "Market rate, Dec 28, 10:40 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,662.67",
-      "note": "Closed Dec 23, up 1.20%.",
+      "value": "5,653.65",
+      "note": "Closed Dec 28, down 0.16%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "NG budget deficit balloons in November",
+      "title": "Philippines to emerge from slowdown in 2027: MUFG",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/23/803202/ng-budget-deficit-balloons-in-november/"
+      "url": "https://bworldonline.com/top-stories/2026/12/27/803359/philippines-to-emerge-from-slowdown-in-2027-mufg/"
     },
     {
-      "title": "BOC implements Marcos’ suspension of LPG, kerosene excise taxes",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627947/boc-implements-marcos-suspension-of-lpg-kerosene-excise-taxes"
-    },
-    {
-      "title": "Residential property prices rise at fastest pace since mid-2025",
+      "title": "El Niño threatens deeper agriculture losses in first semester of 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/23/803177/residential-property-prices-rise-at-fastest-pace-since-mid-2025/"
+      "url": "https://bworldonline.com/top-stories/2026/12/27/803360/el-nino-threatens-deeper-agriculture-losses-in-first-semester-of-2027/"
     },
     {
-      "title": "‘Nonessential’ spending of gov’t agencies under DBM scrutiny",
-      "source": "Inquirer Business",
-      "url": "https://business.inquirer.net/627859/nonessential-spending-of-govt-agencies-under-dbm-scrutiny"
-    },
-    {
-      "title": "PHL may operate under reenacted budget for 3-4 days in 2027",
+      "title": "DBM to tighten screening of infrastructure projects for 2028 budget",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/23/803148/phl-may-operate-under-reenacted-budget-for-3-4-days-in-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/27/803358/dbm-to-tighten-screening-of-infrastructure-projects-for-2028-budget/"
+    },
+    {
+      "title": "2027 national budget to test Marcos admin’s reform pledge",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/the-nation/2026/12/27/803370/2027-national-budget-to-test-marcos-admins-reform-pledge/"
+    },
+    {
+      "title": "House gains footing but still tied to Palace, analysts say",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/the-nation/2026/12/27/803369/house-gains-footing-but-still-tied-to-palace-analysts-say/"
     }
   ],
   "regulation": [
