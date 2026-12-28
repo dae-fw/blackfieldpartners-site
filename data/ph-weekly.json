@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-28",
-  "updatedTime": "10:41 AM",
+  "updatedTime": "5:09 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.20",
-      "note": "Market rate, Dec 28, 10:40 AM.",
+      "value": "₱64.26",
+      "note": "Market rate, Dec 28, 5:09 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,13 +25,18 @@
     },
     {
       "label": "PSE index",
-      "value": "5,653.65",
-      "note": "Closed Dec 28, down 0.16%.",
+      "value": "5,696.27",
+      "note": "Closed Dec 28, up 0.59%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
+    {
+      "title": "Philippine central bank mulls ending bond-loss relief for banks",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/bloomberg/2026/12/28/803492/philippine-central-bank-mulls-ending-bond-loss-relief-for-banks/"
+    },
     {
       "title": "Philippines to emerge from slowdown in 2027: MUFG",
       "source": "BusinessWorld",
@@ -51,11 +56,6 @@
       "title": "2027 national budget to test Marcos admin’s reform pledge",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/the-nation/2026/12/27/803370/2027-national-budget-to-test-marcos-admins-reform-pledge/"
-    },
-    {
-      "title": "House gains footing but still tied to Palace, analysts say",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/12/27/803369/house-gains-footing-but-still-tied-to-palace-analysts-say/"
     }
   ],
   "regulation": [
