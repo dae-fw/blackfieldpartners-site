@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28",
-  "updatedTime": "5:09 PM",
+  "updated": "2026-12-29",
+  "updatedTime": "12:34 PM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.26",
-      "note": "Market rate, Dec 28, 5:09 PM.",
+      "value": "₱64.39",
+      "note": "Market rate, Dec 29, 12:33 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -25,37 +25,37 @@
     },
     {
       "label": "PSE index",
-      "value": "5,696.27",
-      "note": "Closed Dec 28, up 0.59%.",
+      "value": "5,714.97",
+      "note": "Closed Dec 29, up 0.33%.",
       "source": "Philippine Stock Exchange",
       "url": "https://www.pse.com.ph/"
     }
   ],
   "headlines": [
     {
-      "title": "Philippine central bank mulls ending bond-loss relief for banks",
+      "title": "BSP says inflation likely eased in December",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/bloomberg/2026/12/28/803492/philippine-central-bank-mulls-ending-bond-loss-relief-for-banks/"
+      "url": "https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/"
     },
     {
-      "title": "Philippines to emerge from slowdown in 2027: MUFG",
+      "title": "Philippines’ twin deficits to widen in 2026 before narrowing in 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/27/803359/philippines-to-emerge-from-slowdown-in-2027-mufg/"
+      "url": "https://bworldonline.com/top-stories/2026/12/28/803576/philippines-twin-deficits-to-widen-in-2026-before-narrowing-in-2027/"
     },
     {
-      "title": "El Niño threatens deeper agriculture losses in first semester of 2027",
+      "title": "Peso sinks to new low vs US dollar",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/27/803360/el-nino-threatens-deeper-agriculture-losses-in-first-semester-of-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/28/803575/peso-sinks-to-new-low-vs-us-dollar/"
     },
     {
-      "title": "DBM to tighten screening of infrastructure projects for 2028 budget",
+      "title": "Peso depreciation partly self-inflicted, not all about strong dollar: MUFG",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/27/803358/dbm-to-tighten-screening-of-infrastructure-projects-for-2028-budget/"
+      "url": "https://bworldonline.com/top-stories/2026/12/28/803574/peso-depreciation-partly-self-inflicted-not-all-about-strong-dollar-mufg/"
     },
     {
-      "title": "2027 national budget to test Marcos admin’s reform pledge",
+      "title": "AMRO sees narrower Philippine fiscal gap for 2026",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/the-nation/2026/12/27/803370/2027-national-budget-to-test-marcos-admins-reform-pledge/"
+      "url": "https://bworldonline.com/top-stories/2026/12/28/803573/amro-sees-narrower-philippine-fiscal-gap-for-2026/"
     }
   ],
   "regulation": [
