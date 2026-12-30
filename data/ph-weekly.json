@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29",
-  "updatedTime": "4:59 PM",
+  "updated": "2026-12-30",
+  "updatedTime": "11:15 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.21",
-      "note": "Market rate, Dec 29, 4:58 PM.",
+      "value": "₱64.19",
+      "note": "Market rate, Dec 30, 11:14 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
+      "title": "Philippine trade deficit balloons in November",
+      "source": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/29/803853/philippine-trade-deficit-balloons-in-november/"
+    },
+    {
       "title": "BSP says inflation likely eased in December",
       "source": "BusinessWorld",
       "url": "https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/"
     },
     {
-      "title": "Philippines’ twin deficits to widen in 2026 before narrowing in 2027",
+      "title": "Peso’s record lows, stock slump mark turbulent 2026",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/28/803576/philippines-twin-deficits-to-widen-in-2026-before-narrowing-in-2027/"
+      "url": "https://bworldonline.com/top-stories/2026/12/29/803851/pesos-record-lows-stock-slump-mark-turbulent-2026/"
     },
     {
-      "title": "Peso sinks to new low vs US dollar",
+      "title": "Business sector bares legislative wishlist for 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/28/803575/peso-sinks-to-new-low-vs-us-dollar/"
+      "url": "https://bworldonline.com/top-stories/2026/12/29/803850/business-sector-bares-legislative-wishlist-for-2027/"
     },
     {
-      "title": "Peso depreciation partly self-inflicted, not all about strong dollar: MUFG",
+      "title": "Airlines seen facing sustained cost pressures in 2027",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/28/803574/peso-depreciation-partly-self-inflicted-not-all-about-strong-dollar-mufg/"
-    },
-    {
-      "title": "AMRO sees narrower Philippine fiscal gap for 2026",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/28/803573/amro-sees-narrower-philippine-fiscal-gap-for-2026/"
+      "url": "https://bworldonline.com/corporate/2026/12/29/803767/airlines-seen-facing-sustained-cost-pressures-in-2027/"
     }
   ],
   "regulation": [
