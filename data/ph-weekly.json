@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31",
-  "updatedTime": "4:51 PM",
+  "updated": "2027-01-01",
+  "updatedTime": "11:32 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
-      "value": "₱64.19",
-      "note": "Market rate, Dec 31, 4:50 PM.",
+      "value": "₱64.22",
+      "note": "Market rate, Jan 1, 11:30 AM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,29 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "Philippine trade deficit balloons in November",
+      "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/29/803853/philippine-trade-deficit-balloons-in-november/"
+      "url": "https://bworldonline.com/world/2026/12/30/803989/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes/"
     },
     {
-      "title": "BSP says inflation likely eased in December",
+      "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year’s truce",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/"
+      "url": "https://bworldonline.com/world/2026/12/30/803988/russian-attacks-trap-223-miners-in-ukraine-on-eve-of-new-years-truce/"
     },
     {
-      "title": "Peso’s record lows, stock slump mark turbulent 2026",
+      "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/29/803851/pesos-record-lows-stock-slump-mark-turbulent-2026/"
+      "url": "https://bworldonline.com/world/2026/12/30/803984/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyber-risks/"
     },
     {
-      "title": "Business sector bares legislative wishlist for 2027",
+      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/top-stories/2026/12/29/803850/business-sector-bares-legislative-wishlist-for-2027/"
+      "url": "https://bworldonline.com/technology/2026/12/30/803981/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers/"
     },
     {
-      "title": "Airlines seen facing sustained cost pressures in 2027",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "source": "BusinessWorld",
-      "url": "https://bworldonline.com/corporate/2026/12/29/803767/airlines-seen-facing-sustained-cost-pressures-in-2027/"
+      "url": "https://bworldonline.com/technology/2026/12/30/803979/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/"
     }
   ],
   "regulation": [
@@ -85,18 +85,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "Dec 30–31",
-      "title": "Rizal Day and Last Day of the Year",
-      "type": "Regular holiday and special non-working day",
-      "until": "2026-12-31"
-    },
-    {
-      "date": "Dec 31",
-      "title": "End of SEC relief from monthly late-filing penalties",
-      "type": "Regulatory deadline",
-      "until": "2026-12-31"
-    },
     {
       "date": "Jan 1",
       "title": "New Year’s Day",
