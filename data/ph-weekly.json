@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01",
-  "updatedTime": "5:07 PM",
+  "updated": "2027-01-02",
+  "updatedTime": "11:06 AM",
   "indicators": [
     {
       "label": "Peso per US dollar",
       "value": "₱64.25",
-      "note": "Market rate, Jan 1, 4:30 PM.",
+      "note": "Market rate, Jan 1, 6:30 PM.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PHP=X/"
     },
@@ -33,19 +33,29 @@
   ],
   "headlines": [
     {
-      "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/30/803989/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes/"
+      "title": "Rollback for diesel, P2 hike for gasoline expected Jan. 5",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/628635/rollback-for-diesel-p2-hike-for-gasoline-expected-jan-5"
     },
     {
-      "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year’s truce",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/30/803988/russian-attacks-trap-223-miners-in-ukraine-on-eve-of-new-years-truce/"
+      "title": "Overlapping risks seen putting off new foreign investments, says BSP",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/628615/overlapping-risks-seen-putting-off-new-foreign-investments-says-bsp"
     },
     {
-      "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-      "source": "BusinessWorld",
-      "url": "https://bworldonline.com/world/2026/12/30/803984/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyber-risks/"
+      "title": "DA raises tariff on imported rice to 20%",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/628612/da-raises-tariff-on-imported-rice-to-20"
+    },
+    {
+      "title": "Expiring perks expected to spur EV demand growth",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/628610/expiring-perks-expected-to-spur-ev-demand-growth"
+    },
+    {
+      "title": "Bataan picked as first site for PH oil stockpiling",
+      "source": "Inquirer Business",
+      "url": "https://business.inquirer.net/628608/bataan-picked-as-first-site-for-ph-oil-stockpiling"
     }
   ],
   "regulation": [
@@ -75,12 +85,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "Jan 1",
-      "title": "New Year’s Day",
-      "type": "Regular holiday",
-      "until": "2027-01-01"
-    },
     {
       "date": "Jan 3–4",
       "title": "Possible signing of the 2027 national budget",
